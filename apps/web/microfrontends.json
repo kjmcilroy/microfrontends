@@ -1,7 +1,11 @@
 {
   "$schema": "https://turborepo.com/microfrontends/schema.json",
+  "options": {
+    "localProxyPort": 3024
+  },
   "applications": {
     "web": {
+      "packageName": "web",
       "development": {
         "local": {
           "port": 3000
@@ -9,24 +13,15 @@
       }
     },
     "docs": {
+      "packageName": "docs",
       "development": {
-        "local": 3001
+        "local": {
+          "port": 3001
+        }
       },
       "routing": [
         {
           "paths": ["/docs/:path*"]
-        }
-      ]
-    },
-    "admin": {
-      "development": {
-        "local": {
-          "port": 3002
-        }
-      },
-      "routing": [
-        {
-          "paths": ["/admin/:path*"]
         }
       ]
     }

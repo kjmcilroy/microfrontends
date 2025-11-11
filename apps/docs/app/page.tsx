@@ -31,16 +31,14 @@ export default function Home() {
           priority
         />
         <p>But ME?! I&apos;m from localhost:3001!</p>
-        <p style={{ fontSize: 24 }}>
-          👀 ...even though you&apos;re still on :3024
-        </p>
+        <p style={{ fontSize: 24 }}>👀 ...even though you&apos;re still on :3024</p>
 
         <div className={styles.ctas}>
-          <a className={styles.primary} href="/docs/nested">
-            Go to nested page
+          <a className={styles.primary} href="/">
+            Go to root app
           </a>
-          <a className={styles.primary} href="/admin">
-            Go to Vite app
+          <a className={styles.primary} href="/docs/nested">
+            Go to docs nested page
           </a>
         </div>
       </main>
@@ -50,13 +48,7 @@ export default function Home() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
+          <Image aria-hidden src="/window.svg" alt="Window icon" width={16} height={16} />
           Examples
         </a>
         <a
@@ -64,13 +56,7 @@ export default function Home() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
+          <Image aria-hidden src="/globe.svg" alt="Globe icon" width={16} height={16} />
           Go to turborepo.com →
         </a>
       </footer>
