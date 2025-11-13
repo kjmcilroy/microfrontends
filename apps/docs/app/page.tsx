@@ -1,5 +1,6 @@
 import Image, { type ImageProps } from "next/image";
 import styles from "./page.module.css";
+import Link from "next/link";
 
 type Props = Omit<ImageProps, "src"> & {
   srcLight: string;
@@ -35,11 +36,11 @@ export default function Home() {
 
         <div className={styles.ctas}>
           <a className={styles.primary} href="/">
-            Go to root app
+            Go to root
           </a>
-          <a className={styles.primary} href="/docs/nested">
+          <Link className={styles.primary} href="/nested">
             Go to docs nested page
-          </a>
+          </Link>
         </div>
       </main>
       <footer className={styles.footer}>
